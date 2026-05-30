@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Android Exam 2</string>
+
+    <string name="login_title">Login</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="login_button">Login</string>
+    <string name="press_back_again">Press back again to exit</string>
+
+    <string name="mode_title">Select Mode</string>
+    <string name="tab_first">First</string>
+    <string name="tab_second">Second</string>
+    <string name="tab_third">Third</string>
+    <string name="page_label">%1$s Tab</string>
+
+    <string name="set_mode">Set Mode</string>
+    <string name="mode_light">Light</string>
+    <string name="mode_night">Night</string>
+    <string name="mode_system">System</string>
+</resources>
